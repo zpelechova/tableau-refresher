@@ -1,0 +1,6 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Tableau Dashboard Refresher",
+    "description": "The Actor requests a data refresh of a Tableau Public dashboard and stores no data. Check the run log for the result.",
+    "properties": {}
+}
